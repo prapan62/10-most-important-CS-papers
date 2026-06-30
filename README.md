@@ -1,5 +1,7 @@
 # The 10 Most Important Computer Science Papers
 
+by Pranav Pandey
+
 1. Alan Turing — On Computable Numbers (1936)
 
 Link: https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf
