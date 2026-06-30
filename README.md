@@ -73,3 +73,4 @@ Link: https://proceedings.neurips.cc/paper/2020/file/1457c0d6bfcb4967418bfb8ac14
 
 This paper introduced GPT-3. It had 175 billion parameters, which predicted future values based on past values. It showed that LLMs could perform many tasks based on context learning, just by learning from a few examples. Few shot prompting performed better and better than zero shot prompting. Few shot prompting provided examples, while zero shot prompting did not. It showed that as models become larger, they get stronger in context learning abilities. This 175 billion parameter network became the foundation for many AI models today.
 
+Ref: https://youtu.be/ML3q7Ok4hJg?is=u1l39Z9C6A-xOunO
